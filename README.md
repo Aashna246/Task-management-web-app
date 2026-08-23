@@ -1,16 +1,33 @@
-# React + Vite
+# Task Management Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple task management web app built using React and Vite.
 
-Currently, two official plugins are available:
+I made this project to practice React and build a useful application where tasks can be added, managed and tracked easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add new tasks
+- Set task priority
+- Add due dates
+- Search tasks
+- Filter tasks by All, Pending and Completed
+- Mark tasks as completed
+- Delete tasks
+- Productivity progress bar
+- Shows the next important task
+- Task statistics like total, pending, completed and high priority tasks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Aashna246/Task-management-web-app.git
